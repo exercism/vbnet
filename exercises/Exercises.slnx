@@ -120,4 +120,7 @@
     <Project Path="practice/zebra-puzzle/ZebraPuzzle.vbproj" />
     <Project Path="practice/zipper/Zipper.vbproj" />
   </Folder>
+  <Folder Name="/deprecated/">
+    <Project Path="practice/two-fer-old/TwoFer.vbproj" />
+  </Folder>
 </Solution>

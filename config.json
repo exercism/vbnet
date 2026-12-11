@@ -757,6 +757,15 @@
         ]
       },
       {
+        "slug": "two-fer-old",
+        "name": "Two Fer (Old)",
+        "uuid": "57f02d0e-7b75-473b-892d-26a7d980c4ce",
+        "practices": [],
+        "prerequisites": [],
+        "difficulty": 1,
+        "status": "deprecated"
+      },
+      {
         "slug": "acronym",
         "name": "Acronym",
         "uuid": "5583fbaa-0d79-4069-a1c7-782659e737e4",
