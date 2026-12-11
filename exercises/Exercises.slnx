@@ -113,6 +113,7 @@
     <Project Path="practice/twelve-days/TwelveDays.vbproj" />
     <Project Path="practice/two-bucket/TwoBucket.vbproj" />
     <Project Path="practice/two-fer/TwoFer.vbproj" />
+    <Project Path="practice/two-fer-old/TwoFer.vbproj" />
     <Project Path="practice/variable-length-quantity/VariableLengthQuantity.vbproj" />
     <Project Path="practice/word-count/WordCount.vbproj" />
     <Project Path="practice/wordy/Wordy.vbproj" />
