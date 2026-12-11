@@ -113,12 +113,14 @@
     <Project Path="practice/twelve-days/TwelveDays.vbproj" />
     <Project Path="practice/two-bucket/TwoBucket.vbproj" />
     <Project Path="practice/two-fer/TwoFer.vbproj" />
-    <Project Path="practice/two-fer-old/TwoFer.vbproj" />
     <Project Path="practice/variable-length-quantity/VariableLengthQuantity.vbproj" />
     <Project Path="practice/word-count/WordCount.vbproj" />
     <Project Path="practice/wordy/Wordy.vbproj" />
     <Project Path="practice/yacht/Yacht.vbproj" />
     <Project Path="practice/zebra-puzzle/ZebraPuzzle.vbproj" />
     <Project Path="practice/zipper/Zipper.vbproj" />
+  </Folder>
+  <Folder Name="/deprecated/">
+    <Project Path="practice/two-fer-old/TwoFer.vbproj" />
   </Folder>
 </Solution>
